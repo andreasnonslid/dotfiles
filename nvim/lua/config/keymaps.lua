@@ -44,3 +44,7 @@ vim.keymap.set("n", "<leader>z", "za", { desc = "Toggle Fold" })
 vim.keymap.set("n", "<leader>cm", ":let @/ = ''<CR>:%s/\\r//g<CR>", { desc = "Remove Windows Line Endings" })
 vim.keymap.set("n", "<leader>ybn", ":let @+ = expand('%')<CR>", { desc = "Yank Buffer Name" })
 vim.keymap.set("n", "<leader>yfp", ":let @+ = expand('%:p')<CR>", { desc = "Yank Full Path" })
+
+-- Jumplist: o forward, i back (swapped from vim default)
+vim.keymap.set("n", "<C-o>", "<C-i>", { desc = "Jump Forward" })
+vim.keymap.set("n", "<C-i>", "<C-o>", { desc = "Jump Back" })

@@ -18,7 +18,7 @@ local active_title
 local last_used = {}
 
 local function normalize(dir)
-  return vim.fn.fnamemodify(dir, ":p"):gsub("/$", "")
+  return (vim.fn.fnamemodify(dir, ":p"):gsub("/$", ""))
 end
 
 local function uniq_dirs(dirs)
